@@ -1,0 +1,370 @@
+{
+  "orderPrefix": "NS",
+  "shipping": {
+    "cost": 60,
+    "freeOver": 800
+  },
+  "admin": {
+    "email": "admin@naseej.demo",
+    "password": "demo1234"
+  },
+  "categories": [
+    {
+      "id": "c1",
+      "name_en": "Tops",
+      "name_ar": "قطع علوية",
+      "slug": "tops"
+    },
+    {
+      "id": "c2",
+      "name_en": "Bottoms",
+      "name_ar": "قطع سفلية",
+      "slug": "bottoms"
+    },
+    {
+      "id": "c3",
+      "name_en": "Dresses",
+      "name_ar": "فساتين",
+      "slug": "dresses"
+    },
+    {
+      "id": "c4",
+      "name_en": "Outerwear",
+      "name_ar": "ملابس خارجية",
+      "slug": "outerwear"
+    },
+    {
+      "id": "c5",
+      "name_en": "Accessories",
+      "name_ar": "إكسسوارات",
+      "slug": "accessories"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "slug": "linen-overshirt",
+      "name_en": "Linen Overshirt",
+      "name_ar": "قميص كتان فضفاض",
+      "desc_en": "Garment-washed European flax with corozo buttons. Wear it open as a light jacket or buttoned as a shirt.",
+      "desc_ar": "كتان أوروبي مغسول بأزرار كوروزو. يُرتدى مفتوحًا كجاكيت خفيف أو مغلقًا كقميص.",
+      "price": 450,
+      "compare_at": 550,
+      "category_slug": "tops",
+      "image": "/images/products/linen-overshirt.jpg",
+      "rating": 4.7,
+      "reviews": 64,
+      "stock": 24,
+      "featured": true,
+      "tags": [
+        "linen",
+        "summer"
+      ]
+    },
+    {
+      "id": "p2",
+      "slug": "boxy-heavy-tee",
+      "name_en": "Boxy Heavy Tee",
+      "name_ar": "تيشيرت ثقيل واسع",
+      "desc_en": "240gsm combed cotton, pre-shrunk, with a dropped shoulder and a square hem.",
+      "desc_ar": "قطن ممشط 240 جم، معالج ضد الانكماش، بكتف منخفض وحافة مستقيمة.",
+      "price": 220,
+      "compare_at": null,
+      "category_slug": "tops",
+      "image": "/images/products/boxy-tee.jpg",
+      "rating": 4.8,
+      "reviews": 142,
+      "stock": 80,
+      "featured": true,
+      "tags": [
+        "cotton",
+        "basic"
+      ]
+    },
+    {
+      "id": "p3",
+      "slug": "striped-oxford-shirt",
+      "name_en": "Striped Oxford Shirt",
+      "name_ar": "قميص أوكسفورد مخطط",
+      "desc_en": "Yarn-dyed stripes on breathable oxford weave. A relaxed collar that sits open or closed.",
+      "desc_ar": "خطوط مصبوغة بالغزل على نسيج أوكسفورد مريح. ياقة مريحة تصلح مفتوحة أو مغلقة.",
+      "price": 380,
+      "compare_at": null,
+      "category_slug": "tops",
+      "image": "/images/products/striped-shirt.jpg",
+      "rating": 4.5,
+      "reviews": 41,
+      "stock": 36,
+      "featured": false,
+      "tags": [
+        "shirt"
+      ]
+    },
+    {
+      "id": "p4",
+      "slug": "pleated-wide-trousers",
+      "name_en": "Pleated Wide Trousers",
+      "name_ar": "بنطلون واسع بكسرات",
+      "desc_en": "Double front pleats with a high rise and a cropped wide leg in a wool-touch twill.",
+      "desc_ar": "كسرات أمامية مزدوجة بخصر عالٍ ورجل واسعة قصيرة بنسيج تويل بملمس الصوف.",
+      "price": 520,
+      "compare_at": 640,
+      "category_slug": "bottoms",
+      "image": "/images/products/pleated-trousers.jpg",
+      "rating": 4.6,
+      "reviews": 58,
+      "stock": 28,
+      "featured": true,
+      "tags": [
+        "tailoring"
+      ]
+    },
+    {
+      "id": "p5",
+      "slug": "straight-selvedge-jeans",
+      "name_en": "Straight Selvedge Jeans",
+      "name_ar": "جينز مستقيم سلفدج",
+      "desc_en": "14oz selvedge denim, chain-stitched hems, a true straight leg that breaks in beautifully.",
+      "desc_ar": "دنيم سلفدج 14 أونصة، حواف مخيطة بغرزة السلسلة، قصة مستقيمة تزداد جمالًا مع الاستخدام.",
+      "price": 640,
+      "compare_at": null,
+      "category_slug": "bottoms",
+      "image": "/images/products/selvedge-jeans.jpg",
+      "rating": 4.9,
+      "reviews": 96,
+      "stock": 40,
+      "featured": false,
+      "tags": [
+        "denim"
+      ]
+    },
+    {
+      "id": "p6",
+      "slug": "midi-wrap-dress",
+      "name_en": "Midi Wrap Dress",
+      "name_ar": "فستان ميدي بلفّة",
+      "desc_en": "A true wrap silhouette in fluid crepe with a self-tie waist. Moves from office to evening.",
+      "desc_ar": "قصة لّف حقيقية بكريب انسيابي وخصر برباط. ينتقل من المكتب إلى السهرة.",
+      "price": 780,
+      "compare_at": null,
+      "category_slug": "dresses",
+      "image": "/images/products/wrap-dress.jpg",
+      "rating": 4.7,
+      "reviews": 73,
+      "stock": 18,
+      "featured": true,
+      "tags": [
+        "dress"
+      ]
+    },
+    {
+      "id": "p7",
+      "slug": "satin-slip-dress",
+      "name_en": "Satin Slip Dress",
+      "name_ar": "فستان ساتان بقصة انسيابية",
+      "desc_en": "Bias-cut matte satin with adjustable straps. Layers under knitwear or stands alone.",
+      "desc_ar": "ساتان مطفي بقصة مائلة وأحزمة قابلة للتعديل. يُلبس تحت التريكو أو بمفرده.",
+      "price": 690,
+      "compare_at": 820,
+      "category_slug": "dresses",
+      "image": "/images/products/slip-dress.jpg",
+      "rating": 4.4,
+      "reviews": 29,
+      "stock": 15,
+      "featured": false,
+      "tags": [
+        "dress",
+        "evening"
+      ]
+    },
+    {
+      "id": "p8",
+      "slug": "camel-wool-coat",
+      "name_en": "Camel Wool Coat",
+      "name_ar": "معطف صوف بلون الكامل",
+      "desc_en": "Double-faced camel wool blend, hand-finished lapels, unlined for an easy drape.",
+      "desc_ar": "مزيج صوف كامل بوجهين، ياقات مشغولة يدويًا، بدون بطانة لانسيابية مريحة.",
+      "price": 1450,
+      "compare_at": 1800,
+      "category_slug": "outerwear",
+      "image": "/images/products/camel-coat.jpg",
+      "rating": 4.9,
+      "reviews": 112,
+      "stock": 10,
+      "featured": true,
+      "tags": [
+        "coat",
+        "winter"
+      ]
+    },
+    {
+      "id": "p9",
+      "slug": "sherpa-trucker-jacket",
+      "name_en": "Sherpa Trucker Jacket",
+      "name_ar": "جاكيت تراكر ببطانة شيربا",
+      "desc_en": "A 90s-fit trucker with a plush sherpa collar and lining. Corduroy-touch shell with matte shanks.",
+      "desc_ar": "جاكيت بقصة التسعينات بياقة وبطانة شيربا ناعمة. خامة بملمس المخمل المضلع وأزرار مطفية.",
+      "price": 850,
+      "compare_at": null,
+      "category_slug": "outerwear",
+      "image": "/images/products/denim-jacket.jpg",
+      "rating": 4.6,
+      "reviews": 67,
+      "stock": 22,
+      "featured": false,
+      "tags": [
+        "jacket",
+        "winter"
+      ]
+    },
+    {
+      "id": "p10",
+      "slug": "printed-silk-scarf",
+      "name_en": "Printed Silk Scarf",
+      "name_ar": "وشاح حرير مطبوع",
+      "desc_en": "90cm twill silk square with a hand-rolled hem, printed in Como.",
+      "desc_ar": "مربع حرير تويل 90 سم بحافة ملفوفة يدويًا، مطبوع في كومو.",
+      "price": 320,
+      "compare_at": null,
+      "category_slug": "accessories",
+      "image": "/images/products/silk-scarf.jpg",
+      "rating": 4.8,
+      "reviews": 51,
+      "stock": 45,
+      "featured": false,
+      "tags": [
+        "silk",
+        "gift"
+      ]
+    },
+    {
+      "id": "p11",
+      "slug": "structured-leather-tote",
+      "name_en": "Structured Leather Tote",
+      "name_ar": "حقيبة جلد منظمة",
+      "desc_en": "Full-grain leather, cotton lining, one interior pocket. Fits a 14-inch laptop.",
+      "desc_ar": "جلد طبيعي كامل، بطانة قطنية، وجيب داخلي واحد. تسع لابتوب 14 بوصة.",
+      "price": 990,
+      "compare_at": 1200,
+      "category_slug": "accessories",
+      "image": "/images/products/leather-tote.jpg",
+      "rating": 4.7,
+      "reviews": 84,
+      "stock": 16,
+      "featured": true,
+      "tags": [
+        "leather",
+        "bag"
+      ]
+    },
+    {
+      "id": "p12",
+      "slug": "canvas-five-panel-cap",
+      "name_en": "Canvas Five-Panel Cap",
+      "name_ar": "كاب قماشي بخمس قطع",
+      "desc_en": "Brushed cotton canvas with an adjustable brass slider.",
+      "desc_ar": "قماش قطني ناعم بإبزيم نحاسي قابل للتعديل.",
+      "price": 180,
+      "compare_at": null,
+      "category_slug": "accessories",
+      "image": "/images/products/canvas-cap.jpg",
+      "rating": 4.3,
+      "reviews": 22,
+      "stock": 60,
+      "featured": false,
+      "tags": [
+        "cap"
+      ]
+    }
+  ],
+  "coupons": [
+    {
+      "code": "STYLE15",
+      "type": "percent",
+      "value": 15,
+      "min_subtotal": 600
+    },
+    {
+      "code": "NASEEJ100",
+      "type": "fixed",
+      "value": 100,
+      "min_subtotal": 1000
+    },
+    {
+      "code": "VIP25",
+      "type": "percent",
+      "value": 25,
+      "min_subtotal": 2000,
+      "expires_at": "2027-06-30"
+    }
+  ],
+  "orders": [
+    {
+      "customer_name": "Layla Hassan",
+      "email": "layla@example.com",
+      "phone": "01004445566",
+      "address": "5 Brazil St, Zamalek",
+      "city": "Cairo",
+      "subtotal": 1230,
+      "discount": 184.5,
+      "shipping": 0,
+      "total": 1045.5,
+      "coupon_code": "STYLE15",
+      "status": "delivered",
+      "items": [
+        {
+          "product_id": "p4",
+          "qty": 1
+        },
+        {
+          "product_id": "p2",
+          "qty": 2
+        },
+        {
+          "product_id": "p10",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "customer_name": "Karim Nabil",
+      "email": "karim@example.com",
+      "phone": "01123334455",
+      "address": "30 Lebanon Sq",
+      "city": "Giza",
+      "subtotal": 1450,
+      "discount": 0,
+      "shipping": 0,
+      "total": 1450,
+      "status": "shipped",
+      "items": [
+        {
+          "product_id": "p8",
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "customer_name": "Nour Sherif",
+      "email": "nour@example.com",
+      "phone": "01234567890",
+      "address": "9 Talaat Harb St",
+      "city": "Cairo",
+      "subtotal": 460,
+      "discount": 0,
+      "shipping": 60,
+      "total": 520,
+      "status": "confirmed",
+      "items": [
+        {
+          "product_id": "p3",
+          "qty": 1
+        },
+        {
+          "product_id": "p12",
+          "qty": 1
+        }
+      ]
+    }
+  ]
+}
