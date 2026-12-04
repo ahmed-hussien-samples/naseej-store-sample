@@ -70,16 +70,6 @@
     "source": ""
   },
   {
-    "file": "images/products/camel-coat.jpg",
-    "title": "Naseej wordmark tile (original artwork, no third-party content)",
-    "creator": "CastawayVintage",
-    "license": "Original, no attribution required",
-    "license_url": "https://creativecommons.org/licenses/by/2.0/",
-    "source_url": "https://www.flickr.com/photos/44483053@N05/5182682533",
-    "author": "Sample project",
-    "source": ""
-  },
-  {
     "file": "images/products/striped-shirt.jpg",
     "title": "Luke 1977 Men's Studly Dark Navy Mix Striped T-Shirt",
     "creator": "Matthew John Bloomfield",
@@ -142,5 +132,13 @@
     "license": "BY",
     "license_url": "https://creativecommons.org/licenses/by/2.0/",
     "source_url": "https://www.flickr.com/photos/85546319@N04/15938417431"
+  },
+  {
+    "file": "images/products/camel-coat.jpg",
+    "title": "60's camel cape swing coat",
+    "creator": "CastawayVintage",
+    "license": "BY",
+    "license_url": "",
+    "source_url": "https://www.flickr.com/photos/44483053@N05/5182682533"
   }
 ]

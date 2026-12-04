@@ -20,3 +20,4 @@ Run: `cd web && npm i && VITE_API_URL=<api url> npm run dev`. API secrets: DATAB
 - Adele Dejak Tote Bag h014.jpg (Adele Dejak), CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Adele_Dejak_Tote_Bag_h014.jpg
 
 - canvas-cap: "Polo Sport Baseball Cap / Hat" by Menswear Market, BY, https://www.flickr.com/photos/85546319@N04/15938417431
+- camel-coat: "60's camel cape swing coat" by CastawayVintage, BY, https://www.flickr.com/photos/44483053@N05/5182682533
