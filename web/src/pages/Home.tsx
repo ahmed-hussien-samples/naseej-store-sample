@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ArrowRight, PackageCheck, Sprout, Truck } from 'lucide-react';
 import { api } from '@/lib/api';
 import { ProductCard } from '@/components/ProductCard';
-import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
+
+const img = (n: string) => `${import.meta.env.BASE_URL}images/editorial/${n}.jpg`;
 
 export default function Home() {
   const { t, i18n } = useTranslation();
@@ -18,61 +18,51 @@ export default function Home() {
       .then(([p, c]) => { setFeatured(p); setCats(c); })
       .finally(() => setLoading(false));
   }, []);
-  const why = [
-    { icon: Sprout, t: t('home.why1t'), d: t('home.why1d') },
-    { icon: PackageCheck, t: t('home.why2t'), d: t('home.why2d') },
-    { icon: Truck, t: t('home.why3t'), d: t('home.why3d') },
-  ];
   return (
     <div>
-      <section className="bg-secondary">
-        <div className="max-w-6xl mx-auto px-4 py-16 sm:py-24 grid md:grid-cols-2 gap-10 items-center">
-          <div className="space-y-6">
-            <h1 className="text-4xl sm:text-5xl font-extrabold leading-tight tracking-tight">{t('hero.title')}</h1>
-            <p className="text-muted-foreground text-lg max-w-md">{t('hero.sub')}</p>
-            <div className="flex flex-wrap gap-3">
-              <Button render={<Link to="/shop" />} size="lg" className="shrink-0">{t('hero.cta')}<ArrowRight className="h-4 w-4 ms-1 rtl:-scale-x-100" /></Button>
-              <Button render={<Link to="/shop?category=outerwear" />} size="lg" variant="outline" className="shrink-0">{t('hero.secondary')}</Button>
+      <section className="border-b">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-12 gap-0">
+          <div className="md:col-span-5 px-6 py-14 md:py-24 flex flex-col justify-center gap-6 md:border-e">
+            <span className="eyebrow text-muted-foreground">{lang === 'ar' ? 'الإصدار الحالي' : 'Current edit'} · No. 01</span>
+            <h1 className="text-5xl sm:text-6xl leading-[1.05]">{t('hero.title')}</h1>
+            <p className="text-muted-foreground max-w-sm">{t('hero.sub')}</p>
+            <div className="flex gap-6 items-center pt-2">
+              <Link to="/shop" className="eyebrow border-b-2 border-foreground pb-1 font-semibold">{t('hero.cta')}</Link>
+              <Link to="/shop?category=outerwear" className="eyebrow text-muted-foreground pb-1">{t('hero.secondary')}</Link>
             </div>
           </div>
-          <div className="rounded-2xl overflow-hidden border shadow-sm aspect-[4/3] bg-muted">
-            <img src={`${import.meta.env.BASE_URL}images/products/camel-coat.jpg`} alt="Spices" className="w-full h-full object-cover" />
+          <div className="md:col-span-7 grid grid-cols-3 gap-0 h-[420px] md:h-[620px]">
+            <img src={img('jacket')} alt="" className="col-span-2 row-span-2 w-full h-full object-cover" />
+            <img src={img('shirt')} alt="" className="w-full h-full object-cover border-s" />
+            <img src={img('tote')} alt="" className="w-full h-full object-cover border-s border-t" />
           </div>
         </div>
       </section>
-      <section className="max-w-6xl mx-auto px-4 py-14">
-        <div className="flex items-baseline justify-between mb-6">
-          <h2 className="text-2xl font-bold">{t('home.categories')}</h2>
-          <Link to="/shop" className="text-sm text-primary font-medium hover:underline">{t('home.view_all')}</Link>
-        </div>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
-          {cats.map(c => (
-            <Link key={c.slug} to={'/shop?category=' + c.slug} className="rounded-xl border bg-card p-4 text-center hover:border-primary hover:text-primary transition-colors">
-              <div className="font-semibold">{c[`name_${lang}`]}</div>
-              <div className="text-xs text-muted-foreground mt-1">{t('catalog.results', { count: c.count })}</div>
-            </Link>
-          ))}
+      <section className="border-b bg-secondary">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex flex-wrap gap-x-10 gap-y-2 justify-center eyebrow text-secondary-foreground">
+          {cats.map(c => <Link key={c.slug} to={'/shop?category=' + c.slug} className="hover:underline underline-offset-4">{c[`name_${lang}`]} <span className="opacity-60">({c.count})</span></Link>)}
         </div>
       </section>
-      <section className="max-w-6xl mx-auto px-4 pb-14">
-        <div className="flex items-baseline justify-between mb-6">
-          <h2 className="text-2xl font-bold">{t('home.featured')}</h2>
-          <Link to="/shop" className="text-sm text-primary font-medium hover:underline">{t('home.view_all')}</Link>
+      <section className="max-w-7xl mx-auto px-6 py-16">
+        <div className="flex items-end justify-between mb-8 border-b pb-3">
+          <h2 className="text-3xl">{t('home.featured')}</h2>
+          <Link to="/shop" className="eyebrow">{t('home.view_all')} →</Link>
         </div>
         {loading ? (
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">{Array.from({ length: 8 }).map((_, i) => <Skeleton key={i} className="aspect-[3/4] rounded-xl" />)}</div>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">{Array.from({ length: 8 }).map((_, i) => <Skeleton key={i} className="aspect-[3/4]" />)}</div>
         ) : (
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">{featured.map(p => <ProductCard key={p.id} p={p} />)}</div>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10">{featured.map(p => <ProductCard key={p.id} p={p} />)}</div>
         )}
       </section>
-      <section className="bg-secondary">
-        <div className="max-w-6xl mx-auto px-4 py-14 grid sm:grid-cols-3 gap-8">
-          {why.map((w, i) => (
-            <div key={i} className="flex gap-4">
-              <div className="h-11 w-11 rounded-lg bg-primary text-primary-foreground flex items-center justify-center shrink-0"><w.icon className="h-5 w-5" /></div>
-              <div><h3 className="font-semibold">{w.t}</h3><p className="text-sm text-muted-foreground mt-1">{w.d}</p></div>
-            </div>
-          ))}
+      <section className="border-t">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2">
+          <img src={img('trou')} alt="" className="w-full h-80 md:h-[460px] object-cover object-top" />
+          <div className="px-6 py-14 md:px-16 flex flex-col justify-center gap-4 bg-secondary">
+            <span className="eyebrow text-muted-foreground">{lang === 'ar' ? 'عن نسيج' : 'The idea'}</span>
+            <h2 className="text-3xl">{lang === 'ar' ? 'أقل قطع، أطول عمر.' : 'Fewer pieces, worn for years.'}</h2>
+            <p className="text-muted-foreground">{t('home.why1d')}</p>
+            <p className="text-xs text-muted-foreground">{lang === 'ar' ? 'متجر تجريبي بمنتجات وهمية.' : 'Sample store. Fictional products.'}</p>
+          </div>
         </div>
       </section>
     </div>

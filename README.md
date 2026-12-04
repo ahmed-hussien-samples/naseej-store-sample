@@ -10,3 +10,11 @@ Each browser gets its own private demo workspace, seeded on first visit. Admin l
 Live: https://ahmed-hussien-samples.github.io/naseej-store-sample/
 
 Run: `cd web && npm i && VITE_API_URL=<api url> npm run dev`. API secrets: DATABASE_URL, ADMIN_KEY, SESSION_SECRET.
+
+
+## Image credits (added)
+- Jean jacket.jpg (NikosLikomitros), CC0: https://commons.wikimedia.org/wiki/File:Jean_jacket.jpg
+- Trousers MET 40.482 front CP4.jpg (Unknown), CC0: https://commons.wikimedia.org/wiki/File:Trousers_MET_40.482_front_CP4.jpg
+- Marie Lutrell, Silk Scarf, 1941, NGA 12762.jpg (Marie Lutrell), CC0: https://commons.wikimedia.org/wiki/File:Marie_Lutrell,_Silk_Scarf,_1941,_NGA_12762.jpg
+- Seto linen shirt (Saatse Museum).jpg (Unknown authorUnknown author), CC0: https://commons.wikimedia.org/wiki/File:Seto_linen_shirt_(Saatse_Museum).jpg
+- Adele Dejak Tote Bag h014.jpg (Adele Dejak), CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Adele_Dejak_Tote_Bag_h014.jpg
