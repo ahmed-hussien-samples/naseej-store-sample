@@ -52,16 +52,6 @@
     "source": ""
   },
   {
-    "file": "images/products/canvas-cap.jpg",
-    "title": "Naseej wordmark tile (original artwork, no third-party content)",
-    "creator": "Lautaro Andreani",
-    "license": "Original, no attribution required",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "source_url": "https://stocksnap.io/photo/cap-hat-RI84WJYDVA",
-    "author": "Sample project",
-    "source": ""
-  },
-  {
     "file": "images/products/selvedge-jeans.jpg",
     "title": "Jeans clothing line",
     "creator": "Unknown",
@@ -144,5 +134,13 @@
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source_url": "https://commons.wikimedia.org/wiki/File:Adele_Dejak_Tote_Bag_h014.jpg"
+  },
+  {
+    "file": "images/products/canvas-cap.jpg",
+    "title": "Polo Sport Baseball Cap / Hat",
+    "creator": "Menswear Market",
+    "license": "BY",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source_url": "https://www.flickr.com/photos/85546319@N04/15938417431"
   }
 ]

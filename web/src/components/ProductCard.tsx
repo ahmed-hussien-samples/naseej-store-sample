@@ -16,7 +16,7 @@ export function ProductCard({ p }: { p: any }) {
         {p.stock <= 0 && <span className="absolute inset-0 bg-background/60 flex items-center justify-center font-semibold">{t('product.out_of_stock')}</span>}
       </Link>
       <div className="pt-3 flex flex-col gap-1">
-        <Link to={'/product/' + p.slug} className="font-heading text-base leading-snug hover:underline underline-offset-4 line-clamp-1">{p[`name_${lang}`]}</Link>
+        <Link to={'/product/' + p.slug} className="font-heading text-base leading-snug hover:underline underline-offset-4 line-clamp-2">{p[`name_${lang}`]}</Link>
         <div className="flex items-center justify-between gap-2">
           <div className="text-sm">
             <span className="font-medium">{money(p.price)}</span>

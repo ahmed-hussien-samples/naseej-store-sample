@@ -18,3 +18,5 @@ Run: `cd web && npm i && VITE_API_URL=<api url> npm run dev`. API secrets: DATAB
 - Marie Lutrell, Silk Scarf, 1941, NGA 12762.jpg (Marie Lutrell), CC0: https://commons.wikimedia.org/wiki/File:Marie_Lutrell,_Silk_Scarf,_1941,_NGA_12762.jpg
 - Seto linen shirt (Saatse Museum).jpg (Unknown authorUnknown author), CC0: https://commons.wikimedia.org/wiki/File:Seto_linen_shirt_(Saatse_Museum).jpg
 - Adele Dejak Tote Bag h014.jpg (Adele Dejak), CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Adele_Dejak_Tote_Bag_h014.jpg
+
+- canvas-cap: "Polo Sport Baseball Cap / Hat" by Menswear Market, BY, https://www.flickr.com/photos/85546319@N04/15938417431
