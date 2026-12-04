@@ -3,7 +3,7 @@ import { initReactI18next } from 'react-i18next';
 
 const en = {
   translation: {
-    demo_banner: 'SAMPLE / DEMO. Static demo with fictional data, saved only in this browser. No real orders, payments, emails or deliveries.',
+    demo_banner: 'SAMPLE / DEMO. Full-stack demo: fictional data in your own private workspace (API + Postgres). No real orders, payments, emails or deliveries.',
     nav: { home: 'Home', shop: 'Shop', track: 'Track order', admin: 'Admin', credits: 'Credits' },
     search_placeholder: 'Search products…',
     hero: { title: 'Fewer, better clothes', sub: 'Natural fabrics in small runs, cut to last for years. This is a demo store showcasing a complete e-commerce build.', cta: 'Shop the collection', secondary: 'Browse outerwear' },
@@ -23,7 +23,7 @@ const en = {
 };
 const ar = {
   translation: {
-    demo_banner: 'نموذج / عرض تجريبي. نسخة ثابتة ببيانات وهمية تُحفظ في هذا المتصفح فقط. لا طلبات ولا مدفوعات ولا رسائل ولا شحنات حقيقية.',
+    demo_banner: 'نموذج / عرض تجريبي. نسخة كاملة (واجهة + API + قاعدة بيانات) ببيانات وهمية في مساحة خاصة بك. لا طلبات ولا مدفوعات ولا رسائل ولا شحنات حقيقية.',
     nav: { home: 'الرئيسية', shop: 'المتجر', track: 'تتبع الطلب', admin: 'الإدارة', credits: 'الحقوق' },
     search_placeholder: 'ابحث في المنتجات…',
     hero: { title: 'ملابس أقل وأفضل', sub: 'أقمشة طبيعية بكميات صغيرة، مفصَّلة لتدوم سنوات. هذا متجر تجريبي يعرض بناء متجر إلكتروني متكامل.', cta: 'تسوق المجموعة', secondary: 'تصفح الجواكت' },
